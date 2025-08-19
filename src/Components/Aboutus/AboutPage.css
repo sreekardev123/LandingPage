@@ -1,0 +1,83 @@
+.about-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+
+
+
+/* Left Section with only video */
+
+
+
+.left-section {
+  flex: 1;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+.video-wrapper {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+/* Right Section with dynamic background */
+/* .right-section {
+  flex: 2;
+  padding: 40px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+ .right-section {
+  flex: 2;
+  padding: 40px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;         /* ✅ Adds beautiful round corners */
+  margin: 20px;                /* ✅ Adds spacing around */
+  overflow: hidden;            /* ✅ Ensures background doesn't overflow */
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2); /* ✅ Optional subtle glow */
+}
+
+
+.text-content {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 30px;
+  border-radius: 12px;
+  color: #fff;
+  max-width: 700px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+.glow-text {
+  color: #00fff7;
+  text-shadow: 0 0 5px #00fff7, 0 0 10px #00fff7, 0 0 15px #00fff7;
+}
+
+ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+ul li {
+  margin-bottom: 6px;
+}

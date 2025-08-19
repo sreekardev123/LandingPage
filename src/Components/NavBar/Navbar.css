@@ -1,0 +1,177 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 10px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  border: 2px solid #007bff;
+}
+
+.navbar-company {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  display: inline-block;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: all 0.5s ease-in-out;
+  animation: colorShift 6s infinite;
+}
+
+/* Bold only the 24HR7 part */
+.navbar-company::first-line {
+  font-weight: 600;
+}
+
+.navbar-company:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Color shifting animation */
+@keyframes colorShift {
+  0% {
+    color: #0ff0fc;
+  }
+  20% {
+    color: #ff8a65;
+  }
+  40% {
+    color: #00e676;
+  }
+  60% {
+    color: #ffd54f;
+  }
+  80% {
+    color: #9575cd;
+  }
+  100% {
+    color: #0ff0fc;
+  }
+}
+
+.navbar-right {
+  display: flex;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-links li a:hover {
+  color: #1e88e5;
+  font-weight: 600;
+  text-shadow: 0 0 8px rgba(30, 136, 229, 0.5);
+  transform: scale(1.05);
+}
+
+/* Weather Icon */
+.weather-icon {
+  font-size: 1.6rem;
+  display: inline-block;
+  transition: transform 0.6s ease, text-shadow 0.5s ease;
+  cursor: pointer;
+  color: #ff9800;
+}
+
+.weather-icon:hover {
+  transform: rotate(360deg) scale(1.1);
+  text-shadow: 0 0 15px #ffc107, 0 0 25px #ff5722;
+  color: #ff5722;
+}
+
+/* Log In Button */
+.login-button {
+  padding: 6px 15px;
+  background-color: #1e88e5;
+  color: #fff !important;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 0 0 transparent;
+}
+
+.login-button:hover {
+  background-color: #1565c0;
+  box-shadow: 0 0 15px rgba(21, 101, 192, 0.7);
+  transform: scale(1.05);
+}
+
+/* Dropdown menu positioning */
+.dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  position: absolute;
+  top: 100%;
+  right: 15px; /* ⬅ adds space from the right edge */
+  background: white;
+  min-width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 10px 0;
+  border-radius: 10px;
+  z-index: 1000;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  list-style: none; /* ⬅ removes dots */
+}
+
+/* Show when active */
+.dropdown.show .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Remove list dots & adjust spacing */
+.dropdown-menu li {
+  width: 100%;
+  list-style: none; /* ⬅ ensures no bullets */
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 8px 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-menu li a:hover {
+  background: #f0f0f0;
+}
